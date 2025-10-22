@@ -1,0 +1,40 @@
+# Build & IDE
+/build/
+/out/
+/bin/
+/obj/
+/x64/
+/Debug/
+/Release/
+/RelWithDebInfo/
+/CMakeFiles/
+/cmake-build-*/
+CMakeCache.txt
+*.user
+*.suo
+*.VC.db
+.vs/
+
+# vcpkg artifacts
+/vcpkg_installed/
+/vcpkg/
+/installed/
+/vsbuild/
+
+# Logs & temps
+*.log
+*.tlog
+*.ilk
+*.pdb
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Project binaries / data (if big, prefer LFS)
+*.onnx
+*.ply
+*.pcd
+*.bag
+*.mp4
+*.avi

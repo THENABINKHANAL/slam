@@ -1,0 +1,12 @@
+{
+  "name": "gaussian-splat",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "eigen3",
+    "opencv",
+    {
+      "name": "ceres",
+      "features": [ "suitesparse" ]
+    }
+  ]
+}
